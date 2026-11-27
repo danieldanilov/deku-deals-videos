@@ -1,0 +1,18 @@
+{
+  "name": "deku-deals-videos",
+  "version": "2.3.0",
+  "private": true,
+  "description": "A Tampermonkey userscript that embeds YouTube reviews and gameplay on Deku Deals game pages.",
+  "license": "MIT",
+  "author": "Daniel Danilov",
+  "repository": "github:danieldanilov/deku-deals-videos",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint --no-eslintrc -c .eslintrc.json deku-deals-videos.user.js",
+    "test": "npm run lint && node tests/run.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-plugin-userscripts": "^0.5.6"
+  }
+}
